@@ -157,14 +157,10 @@ Contoh tampilan yang dapat disertakan:
 - Halaman keranjang.
 - Tampilan aplikasi saat dijalankan pada perangkat Android.
 
-<!-- Setelah screenshot diunggah, tambahkan gambar menggunakan format:
-![Halaman Utama](screenshots/halaman-utama.png)
--->
-
 ## 12. Pengembang
 
 **Widhiya Aprilia**  
 NIM: 2305101025  
 Kelas: 7B
 
-Proyek ini dibuat untuk memenuhi tugas Ujian Tengah Semester (UTS) mata kuliah Pemrograman Mobile.
+.
