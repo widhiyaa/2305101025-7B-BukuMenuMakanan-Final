@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="14dp"
+    android:clickable="false"
+    app:cardCornerRadius="16dp"
+    app:cardElevation="4dp"
+    app:cardBackgroundColor="#FFFFFF">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:padding="10dp"
+        android:gravity="center_vertical"
+        android:clickable="false">
+
+        <!-- Foto Menu -->
+        <ImageView
+            android:id="@+id/ivFotoMenu"
+            android:layout_width="110dp"
+            android:layout_height="110dp"
+            android:scaleType="centerCrop"
+            android:contentDescription="Foto menu"
+            android:src="@android:drawable/ic_menu_gallery"
+            android:clickable="false"
+            android:focusable="false" />
+
+        <!-- Informasi Menu -->
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="vertical"
+            android:paddingStart="12dp"
+            android:paddingEnd="4dp"
+            android:clickable="false">
+
+            <!-- Nama Menu -->
+            <TextView
+                android:id="@+id/tvNamaMenu"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Nama Menu"
+                android:textColor="#4A2818"
+                android:textSize="17sp"
+                android:textStyle="bold"
+                android:maxLines="2"
+                android:clickable="false"
+                android:focusable="false" />
+
+            <!-- Kategori -->
+            <TextView
+                android:id="@+id/tvKategori"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="5dp"
+                android:text="Makanan"
+                android:textColor="#A66A45"
+                android:textSize="13sp"
+                android:clickable="false" />
+
+            <!-- Harga -->
+            <TextView
+                android:id="@+id/tvHarga"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="5dp"
+                android:text="Rp15.000"
+                android:textColor="#C65D32"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:clickable="false" />
+
+            <!-- Tombol Detail -->
+            <Button
+                android:id="@+id/btnDetail"
+                android:layout_width="wrap_content"
+                android:layout_height="48dp"
+                android:layout_marginTop="8dp"
+                android:backgroundTint="#C76D45"
+                android:text="Lihat Detail"
+                android:textAllCaps="false"
+                android:textColor="#FFFFFF"
+                android:textSize="12sp"
+                android:paddingStart="14dp"
+                android:paddingEnd="14dp"
+                android:clickable="true"
+                android:enabled="true"
+                android:focusable="true" />
+
+            <!-- Tombol Tambah Keranjang -->
+            <Button
+                android:id="@+id/btnTambahKeranjang"
+                android:layout_width="wrap_content"
+                android:layout_height="48dp"
+                android:layout_marginTop="6dp"
+                android:backgroundTint="#557A46"
+                android:text="+ Keranjang"
+                android:textAllCaps="false"
+                android:textColor="#FFFFFF"
+                android:textSize="12sp"
+                android:paddingStart="14dp"
+                android:paddingEnd="14dp"
+                android:clickable="true"
+                android:enabled="true"
+                android:focusable="true" />
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+</androidx.cardview.widget.CardView>
